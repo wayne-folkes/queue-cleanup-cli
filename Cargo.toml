@@ -1,0 +1,15 @@
+[package]
+name = "queue-cleanup-cli"
+version = "0.1.0"
+edition = "2021"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[dependencies]
+aws-config = { version = "1.1.7", features = ["behavior-version-latest"] }
+aws-sdk-sqs = "1.15.0"
+tokio = { version = "1", features = ["full"] }
+
+[dev-dependencies]
+mockito = "1.4.0"
+aws-types = "1.1.7"
